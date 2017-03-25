@@ -8,11 +8,11 @@ I'm not sure where I'm going to really store them yet, so here is as good a plac
 ## Screenshots
 
 ### First Commit
-[+] Adding general project structure for controls, converters, and view models
-[+] Adding Effects control and view model, basic design of the TRAPS card
-[+] Adding EffectSuitToColor converter
-[+] Adding stubbed EffectsSheet control
-[+] Adding stubbed Character view model and CharacterSheet control
+[+] Adding general project structure for controls, converters, and view models  
+[+] Adding Effects control and view model, basic design of the TRAPS card  
+[+] Adding EffectSuitToColor converter  
+[+] Adding stubbed EffectsSheet control  
+[+] Adding stubbed Character view model and CharacterSheet control  
 
 [[MilestoneImages/FirstCommit.png|alt=Four effects, one for each effect suit]]
 
