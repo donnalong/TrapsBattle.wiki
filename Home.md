@@ -14,4 +14,4 @@ I'm not sure where I'm going to really store them yet, so here is as good a plac
 [+] Adding stubbed EffectsSheet control
 [+] Adding stubbed Character view model and CharacterSheet control
 
-![First commit image: Four effects, one for each effect suit](MilestoneImages/FirstCommit.jpg) 
+![First commit image: Four effects, one for each effect suit](/MilestoneImages/FirstCommit.jpg) 
