@@ -16,3 +16,5 @@ I'm not sure where I'm going to really store them yet, so here is as good a plac
 
 ![First commit image: Four effects, one for each effect suit](MilestoneImages/FirstCommit.png) 
 
+[[MilestoneImages/FirstCommit.png]]
+
