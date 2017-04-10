@@ -7,6 +7,15 @@ I'm not sure where I'm going to really store them yet, so here is as good a plac
 
 ## Screenshots
 
+### Merging Character
+Merge branch 'character'  
+  
+[+] Characters have a control, displaying stats, an effectsheet, and a list of possible effects  
+[+] Effects can be slotted, unslotted, flipped in their slots, and can have counters added to them  
+[+] Global "Next Round" button that unflips all flipped effects and decrements all counters  
+  
+[[MilestoneImages/3-FinishedCharacterSheet.png|alt=Character sheet with stats, and an effect sheet]]
+
 ### Merging Effect Slots
 Merge branch 'effect-slots'  
   
